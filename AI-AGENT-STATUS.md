@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-jvm
 - **Description:** JVM
-- **Implementation:** Rust crate — 2 source file(s), ~103 LOC
+- **Implementation:** Rust crate — 3 source file(s), ~688 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** docs: refresh AI-AGENT-STATUS.md (generated status, connections, agent rules) (2026-12-09)
+- **Last commit:** jvm: JVMS class-file parser (constant pool, members, attrs) (2026-12-09)
 - **Working tree:** clean
 
 ## Connection status
