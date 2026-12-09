@@ -1,5 +1,11 @@
 //! SigmaOS-jvm — backend-dispatch library.
+//!
+//! Plus a JVMS §4 class-file parser: constant pool (all tags incl.
+//! invokedynamic/module), fields/methods with decoded access flags,
+//! attributes, and java version mapping.
 #![forbid(unsafe_code)]
+
+pub mod classfile;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
