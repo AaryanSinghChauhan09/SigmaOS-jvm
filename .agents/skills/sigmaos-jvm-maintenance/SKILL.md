@@ -1,6 +1,6 @@
 ---
 name: sigmaos-jvm-maintenance
-description: Maintain SigmaOS-jvm (system): JVM
+description: "Maintain SigmaOS-jvm (system): JVM"
 ---
 
 # SigmaOS-jvm Maintenance & Parity Skill
