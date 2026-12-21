@@ -1,6 +1,6 @@
 # SigmaOS-jvm
 
-- **Description:** JVM
+- **Description:** Java class-file model — constant-pool parsing, attributes, version checks
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~688 non-empty LOC
 - **Tests:** `tests/` present
