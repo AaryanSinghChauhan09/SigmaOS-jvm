@@ -7,7 +7,7 @@ description = "Java class-file model — constant-pool parsing, attributes, vers
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-jvm"]
 depends_on = []
 
 [maturity]
