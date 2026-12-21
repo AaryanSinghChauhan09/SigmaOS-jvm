@@ -3,7 +3,7 @@ name = "SigmaOS-jvm"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "JVM"
+description = "Java class-file model — constant-pool parsing, attributes, version checks"
 upstream = []
 
 [contract]
