@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** JVM
+- **Description:** Java class-file model — constant-pool parsing, attributes, version checks
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-jvm` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
