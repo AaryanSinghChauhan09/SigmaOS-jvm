@@ -4,7 +4,7 @@ JVM
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-jvm`
 - **Maturity:** Implemented
 - **Language:** rust
 
