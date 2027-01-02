@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-jvm"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-jvm" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_jvm" \
         "${STAGE}/usr/bin/sigmaos-jvm"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-jvm/copyright"
