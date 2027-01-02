@@ -1,6 +1,7 @@
 ## SigmaOS-jvm
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-jvm — Development Plan
 - [jvm_Wiki](jvm_Wiki.md) — SigmaOS-jvm Component Wiki
 
 ## Fleet
